@@ -1,0 +1,6 @@
+{
+  "port": 7860,
+  "host": "0.0.0.0",
+  "api_keys": ["Qwerty.6967"],
+  "temporary_chats": true
+}
